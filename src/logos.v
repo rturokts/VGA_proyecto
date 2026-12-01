@@ -103,7 +103,7 @@ endmodule
     
     
 
-module logo_rom (
+module logo_romb (
     input  wire       logo_sel,
     input  wire [6:0] x,
     input  wire [6:0] y,
