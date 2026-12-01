@@ -1,4 +1,4 @@
-`timescale 1ns/1ps
+
 
 // 128x80 two-logo ROM.
 // pixel_code: 00 background, 01 primary, 10 secondary.
