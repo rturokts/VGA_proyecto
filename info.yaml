@@ -25,7 +25,7 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: "logo select"
+  ui[0]: "l"
   ui[1]: "Background select"
   ui[2]: ""
   ui[3]: ""
