@@ -172,7 +172,4 @@ endmodule
 `default_nettype wire
 
 
-endmodule
-
-`default_nettype wire
 
