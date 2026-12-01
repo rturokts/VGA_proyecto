@@ -178,7 +178,7 @@ module tt_um_vga_logo (
 
     assign uio_out = 8'b0;
     assign uio_oe  = 8'b0;
-    wire _unused = (ena 1'b0);
+    wire _unused = ena;
 endmodule
 
 
